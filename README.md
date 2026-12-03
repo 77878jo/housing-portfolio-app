@@ -2,8 +2,9 @@
 
 Companion app to our group assignment for 2270 Financial Modeling (Nova SBE).
 
-- **Live app:** [add the .streamlit.app link here]
-- **Group:** [Moodle group name]: [member 1], [member 2], [member 3], [member 4], [member 5]
+- **Live app:** https://housing-porfolio-app.streamlit.app/
+- **Group:** BJ
+- **Members:** Salvador Tavares da Silva (56860), Daniel Pereira (56586), Bernardo Fonseca (56801), Juan Negri (77878), Antonio Perez (77771), Marta Rafael (80041)
 
 The app backtests the same strategy as our notebook and prospectus: an equal-weighted portfolio of 18 European
 housing and construction stocks, in euros, from February 2011 to December 2025, compared with the STOXX Europe
