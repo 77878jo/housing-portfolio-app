@@ -80,6 +80,6 @@ All calculations are in `strategy.py` and use the notebook's formulas:
 
 ## Use of AI
 
-The app code was written with the help of Claude Anthropic). We checked the outputs against
-the notebook: with the default settings February 2011 – December 2025, monthly rebalancing,
+The app code was written with the help of Claude Anthropic). We checked the outputs against
+the notebook: with the default settings February 2011 – December 2025, monthly rebalancing,
 0.5% cost), every number the app shows equals the notebook’s.
