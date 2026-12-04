@@ -76,10 +76,10 @@ All calculations are in `strategy.py` and use the notebook's formulas:
 | `app.py` | the web page: sidebar, charts and tables |
 | `strategy.py` | all calculations, following the notebook |
 | `portfolio_data.csv` | the notebook's monthly returns (from the notebook's export cell) |
-| `sample_data.csv` | made-up test data, used only until `portfolio_data.csv` is uploaded |
 | `requirements.txt` | Python packages the app needs |
 
 ## Use of AI
 
-[Describe your use, e.g.: The app code was written with the help of Claude (Anthropic). We checked that, with the
-notebook's settings, every number the app shows equals the notebook's.]
+The app code was written with the help of Claude Anthropic). We checked the outputs against
+the notebook: with the default settings February 2011 – December 2025, monthly rebalancing,
+0.5% cost), every number the app shows equals the notebook’s.
